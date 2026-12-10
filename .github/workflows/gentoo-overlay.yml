@@ -1,0 +1,39 @@
+name: Update Gentoo overlay
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published Gentoo release tag
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency: fulli-gentoo-overlay
+jobs:
+  update:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.release.tag_name, 'gentoo-v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - env:
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^gentoo-v([0-9]+\.[0-9]+\.[0-9]+)$ ]]
+          version="${BASH_REMATCH[1]}"
+          test "$(gh release view "$TAG" --json isDraft --jq '.isDraft')" = false
+          gh release download "$TAG" --dir "$RUNNER_TEMP/fullidist" \
+            -p "Fulli-VPN-$version-gentoo-amd64.tar.xz" -p "Fulli-VPN-$version-gentoo-arm64.tar.xz"
+          python3 .github/scripts/gentoo-manifest.py "$version" "$RUNNER_TEMP/fullidist"
+          git add -- net-vpn/fulli-vpn-bin
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Update Fulli VPN for Gentoo to $version"
+            git push origin HEAD:main
+          fi
