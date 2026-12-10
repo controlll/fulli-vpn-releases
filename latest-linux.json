@@ -1,15 +1,15 @@
 {
-  "version": "1.8.27",
-  "notes": "Fulli VPN for Linux. Signed updates and one-time tunnel authorization for each local account.",
-  "pub_date": "2026-12-08T18:31:43Z",
+  "version": "1.8.28",
+  "notes": "В настройках Linux доступно раздельное туннелирование. Для приложения, домена, IP-адреса или подсети можно выбрать страну VPN, основной сервер или прямое соединение. В режиме «только выбранное» остальной трафик идёт напрямую. Правило приложения имеет приоритет над адресом.",
+  "pub_date": "2026-12-10T20:15:03Z",
   "platforms": {
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSS3lRRlNzUXd4b2VzcUVPa1VRY3Z0NGxDRklSeUJ1eGg1bnQzbmVvdzBxVDYrVi8yYmxhWnJtSFBha0tDd3VtR1lucWpFRWZ6L01hY1d2aVFxNUMvaG1hSEN1Wjk3Z2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU0NjgxCWZpbGU6RnVsbGktVlBOLTEuOC4yNy1hbWQ2NC5kZWIKRUVlMHE3Rzhobk13UGpWL2k2WktZVFY1YTJJZGRtL25DNWE3Y2FvYmtIT0pMLzBrejAvK0ZiWE9FZjFiRnZ3ZmJDYlZremdkc0V4N1JVM0FweGY4Q3c9PQo=",
-      "url": "https://github.com/controlll/fulli-vpn-releases/releases/download/linux-v1.8.27/Fulli-VPN-1.8.27-amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSS3lRRlNzUXd4b1hBNkRDaUVERGhUWkVySHVnNHU5MUpLWkU5RDczbWl3YjJVejViSkcxTC9VRGs1RHVMellMNzBsTW0yWHZLYVJBZ3NLS29XY21zelIwclh1VnV1NFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTMzNjE2CWZpbGU6RnVsbGktVlBOLTEuOC4yOC1hbWQ2NC5kZWIKK21tWExxY3VOS0tIWW9ZNHVhaWxGams4bWhlbG8wNXZvd0JuRWZvMXErRVpsUWloYTBxN3kwTnpWb3ZYTWtSRmJRQzRCcFlQbHJuSUV6b2VhZVFWQ2c9PQo=",
+      "url": "https://github.com/controlll/fulli-vpn-releases/releases/download/linux-v1.8.28/Fulli-VPN-1.8.28-amd64.deb"
     },
     "linux-aarch64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSS3lRRlNzUXd4b1JyQXFUek1oMTRTUkw1bHJCZWUzVStqZXY5c0drWFRLcE9rM29wWkFGNzBCRm1Zbk9Hb2lSOHVFeENBNzZwcjZjcFlQOG1wWXdLWWtaWVlnK3U0bmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU0NjU3CWZpbGU6RnVsbGktVlBOLTEuOC4yNy1hcm02NC5kZWIKaU5iN2tzSHVNUnFaSE9mZzhHV2l0eW8ydDJxS3ZHbnZ4U0NMWGdBVUJlR2VveGV5TjY1UW1yZm9DanBmVjdRVHRESE9UdzBkTHAvYXA2dmtlbDJlRHc9PQo=",
-      "url": "https://github.com/controlll/fulli-vpn-releases/releases/download/linux-v1.8.27/Fulli-VPN-1.8.27-arm64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSS3lRRlNzUXd4b1dKc3VrR1RDSU5HY1lIV0UwejJibXpQZW5Ra2phMkk2RjRqTHJHWXM5ZGVSblRaVlZCZk1sOFRXZktObmFIWTJjUERubXU0V0puNHJ2T05WUGhtZmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTMzNDEzCWZpbGU6RnVsbGktVlBOLTEuOC4yOC1hcm02NC5kZWIKUmdwUjlvWE1hOXo5bWR4V0tvdUMrUmRQeHMvN0lPdkM2bmUrZkxHNDJhaitBZ1ZuVHlURHJzZ2xmTWxpZ0t6akVxdE1ZamFTVkJUR1hZZUVQVnNIQXc9PQo=",
+      "url": "https://github.com/controlll/fulli-vpn-releases/releases/download/linux-v1.8.28/Fulli-VPN-1.8.28-arm64.deb"
     }
   }
 }
